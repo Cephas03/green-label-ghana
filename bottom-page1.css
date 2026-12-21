@@ -1,0 +1,187 @@
+/* ==========================================================================
+   1. Base Footer Panel Layout & Responsiveness
+   ========================================================================== */
+.bottom-page {
+  background-color: rgb(0, 90, 0); /* Deep premium forest green */
+  padding: 40px 5% 40px 5%;
+  font-family: 'Raleway', sans-serif;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media only screen and (min-width: 800px) {
+  .bottom-page {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .quick-links, .further-inquiries, .follow-on-div, .bottom-right-div {
+    flex: 1;
+  }
+}
+
+@media only screen and (max-width: 799px) {
+  .further-inquiries, .follow-on-div, .bottom-right-div {
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* ==========================================================================
+   2. Typography Components (Section Headings)
+   ========================================================================== */
+.quick-links-p, 
+.for-p, 
+.recent-tweet, 
+.follow-on-facebook {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+/* Accent underline under headings */
+.quick-links-p::after, 
+.for-p::after, 
+.recent-tweet::after, 
+.follow-on-facebook::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 35px;
+  height: 2px;
+  background-color: #4CAF50; /* Signature green accent line */
+}
+
+/* ==========================================================================
+   3. Quick Links Section & Interactive Anchor Hover Outlooks
+   ========================================================================== */
+.bottom-left-div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bottom-left-anchor {
+  display: block;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;    
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background-color: rgba(2, 56, 4, 0.53); /* Soft glass box effect */
+  border-left: 3px solid transparent;
+  border-radius: 0 4px 4px 0;
+  transition: all 0.25s ease-in-out;
+}
+
+/* Premium Hover State */
+.bottom-left-anchor:hover {
+  color: #ffffff !important;
+  background-color: rgba(7, 121, 45, 0.08);
+  border-left: 3px solid #4CAF50; /* Pops out active accent green line */
+  padding-left: 20px; /* Elegant micro-slide kinetic movement */
+  box-shadow: inset 5px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   4. Further Inquiries Column
+   ========================================================================== */
+.further-inquiries {
+  line-height: 1.6;
+}
+
+.contact-p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 5px;
+}
+
+.green-p, 
+.ministry-p, 
+.beach-p, 
+.osu-p {
+  color: #e2f0d9; /* Muted sage cream for crisp, premium readability */
+  font-size: 0.85rem;
+  margin: 2px 0;
+}
+
+.osu-p {
+  margin-bottom: 18px;
+}
+
+.number-p, 
+.open-p {
+  color: #ffffff;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+.mail-p {
+  text-decoration: none;
+  color: #4CAF50;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.mail-p:hover {
+  color: #66bb6a;
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   5. Social Modules & Third-Party Embeds
+   ========================================================================== */
+.follow-on-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.iframe {  
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   6. Footnote & Global Licensing Strip
+   ========================================================================== */
+.footnote {
+  background-color: #074e0d; /* Slightly deeper base row tone */
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'Raleway', sans-serif;
+}
+
+.ghana {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+.bottom-icon1 {
+  display: flex;
+  gap: 16px;
+}
+
+.bottom-icon1 a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.1rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.bottom-icon1 a:hover {
+  color: #4CAF50;
+  transform: scale(1.15);
+}

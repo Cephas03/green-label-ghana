@@ -1,0 +1,52 @@
+p {
+    font-family: Raleway;
+   }
+   .high-quality {
+    
+    color: rgb(94, 93, 93);
+    font-size: 20px;    
+    text-align: center;
+    
+   }
+   .high-quality1 {
+    position: relative;
+    display: flex;
+    flex: 1;
+    margin-top: 20px;
+    justify-content: center;
+    
+    
+       
+   }
+   .partners {
+    font-size: 28px;
+    text-align: center;
+    color: rgb(94, 93, 93);
+   }
+   
+   .button-logo {
+    border: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-width: 2px;
+    border-color: rgb(214, 214, 214); 
+    margin-left: 10px; 
+    background-color: rgb(255, 255, 255);    
+    padding: 4px;
+    display: block;
+    justify-content: center;
+   }
+   .partners-image {
+    width: 100px;
+    height: 80px;
+    padding-bottom: 30px;
+   }
+   .button-logo:hover {
+    border: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-width: 2px;
+   }
+   

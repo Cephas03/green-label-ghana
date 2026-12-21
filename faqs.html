@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Frequently Asked Questions - Ghana Green Label Certification, Food Safety and Compliance">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs | Ghana Green Label</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="header1.css">
+  <link rel="stylesheet" href="bottom-page1.css">
+  <link rel="stylesheet" href="mainbody.css">
+  <link rel="stylesheet" href="partners.css">
+  <link rel="stylesheet" href="mainbody.js">
+  <script src="https://kit.fontawesome.com/4b447492dc.js" crossorigin="anonymous"></script>
+
+  <style>
+    /* FAQs Page Specific Styling */
+    .faq-banner {
+      background-color: #f4f9f4;
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom: 3px solid #4CAF50;
+      font-family: 'Raleway', sans-serif;
+    }
+    .faq-banner h1 {
+      font-size: 2.5rem;
+      color: #2e5a2f;
+      margin-bottom: 10px;
+    }
+    .faq-container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: 'Raleway', sans-serif;
+    }
+    
+    /* Accordion Styles */
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      overflow: hidden;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+    .faq-question {
+      background: #ffffff;
+      padding: 20px;
+      width: 100%;
+      text-align: left;
+      border: none;
+      outline: none;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #2e5a2f;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.2s ease;
+    }
+    .faq-question:hover {
+      background: #f4f9f4;
+    }
+    .faq-question i {
+      color: #4CAF50;
+      transition: transform 0.3s ease;
+    }
+    /* Active class toggled by JS */
+    .faq-question.active i {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+      background: #fafafa;
+    }
+    .faq-answer-content {
+      padding: 20px;
+      line-height: 1.7;
+      color: #444;
+      border-top: 1px solid #eee;
+    }
+    .faq-answer-content ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+    .faq-answer-content li {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header Section (Matches Your Homepage Layout) -->
+<div class="header2">
+   <img class="logo" src="greenlabel logo.jpg" alt="Green Label Logo">
+   <div class="mobile-screen">
+      <img class="hamburger-mobile" src="Images/hamburger-menu.svg">   
+    <nav class="menu-dropdown">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="serviceproviders.html">Service Providers</a>
+      <a href="certification.html">Certification</a>
+      <a href="mediagallery.html">Media/Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+   </nav>
+  </div>
+   <div class="right-header">
+    <button class="call-button1">Call +233 55 843 9499</button>
+    <button class="call-button1">+233 50 962 4909</button>
+  </div>
+</div>
+
+<div class="header-menu-list">
+  <div class="header-dropdown-container">
+    <img class="hamburger-menu" src="Images/hamburger-menu.svg">
+    <div class="header-menu-dropdown">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="serviceproviders.html">Service Providers</a>
+      <a href="certification.html">Certification</a>
+      <a href="mediagallery.html">Media/Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="header-menu"><a class="home" href="index.html">Home</a></div>
+  <div class="header-menu"><a class="about" href="about.html">About</a></div>
+  <div class="header-menu"><a class="service-providers" href="serviceproviders.html">Service Providers</a></div>
+  <div class="header-menu"><a class="certification" href="certification.html">Certification</a></div>
+  <div class="header-menu"><a class="media-gallery" href="mediagallery.html">Media/Gallery</a></div>
+  <div class="header-menu"><a class="events" href="events.html">Events</a></div>
+  <div class="header-menu"><a class="faqs" href="faqs.html" style="font-weight: bold; color: #2e5a2f;">FAQs</a></div>
+  <div class="header-menu"><a class="contact" href="contact.html">Contact</a></div>
+  <br>
+</div>
+
+<!-- Main Content Area -->
+<div class="faq-banner">
+  <h1>Frequently Asked Questions</h1>
+  <p>Find answers to common questions about our certifications, standards, and produce parameters.</p>
+</div>
+
+<div class="faq-container">
+
+  <!-- FAQ 1 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      What exactly is the Ghana Green Label Scheme?
+      <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-content">
+        The Ghana Green Label Scheme is a quality assurance initiative developed by the Ministry of Food and Agriculture (MoFA) alongside development partners. It establishes a rigorous localized compliance framework to certify that fresh fruits and vegetables sold in retail markets are cultivated using environmentally safe, hygienic, and sustainable agricultural practices.
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ 2 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      How can a consumer identify Green Label certified produce?
+      <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-content">
+        Certified products can be identified by looking for the official **Green Label tag, sticker, or branded container** at retail points. Major partner supermarkets (such as Palace Mall, MaxMart, and Marina Mall) maintain designated, clean display bins dedicated exclusively to farmers whose systems have been audited and certified by the Secretariat.
+        <br>
+        <img src="Images/GL labelled cabbage2.jpg" alt="Green Label Certified Cabbage" style="max-width: 80%; height: auto; margin-top: 15px;">
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ 3 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      What are the primary safety parameters checked during farm audits?
+      <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-content">
+        Independent auditors evaluate multiple key areas across the agricultural cycle, including:
+        <ul>
+          <li><strong>Water Source Safety:</strong> Vetting irrigation to ensure only clean water is used, with zero contamination from untamed runoffs or sewage.</li>
+          <li><strong>Chemical Residue Management:</strong> Confirming that approved organic or regulated fertilizers are applied in correct ratios, and observing strict pre-harvest interval timing.</li>
+          <li><strong>Hygienic Postharvest Handling:</strong> Ensuring sorting fields and transportation boxes are clean, preventing bacterial cross-contamination before shipping.</li>
+          <li><strong>Enviromental Sustainability:</strong> Assessing soil health conservation, biodiversity protection, responsible waste and packaging disposal, and resource-efficient production practices across the farm.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ 4 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      How long does a Green Label certification remain valid?
+      <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-content">
+        Once awarded by the Certification Committee, a certificate remains valid for **one year**. To maintain certification, value chain actors must undergo an annual full compliance audit. Additionally, the Secretariat reserves the right to run unannounced surveillance inspections or field sampling routines to verify consistency.
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ 5 -->
+  <div class="faq-item">
+    <button class="faq-question">
+      Are smallholder farmers eligible to apply for certification?
+      <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-content">
+        Yes! The Scheme is specifically modeled to accommodate both large commercial operations and smallholder farmer groups or cooperatives. Through strategic projects funded by our partners (such as GIZ and HortiFresh), technical advisors are deployed to help smallholders understand the Farmer's Manual instructions and offset initial compliance or laboratory overhead costs.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer Section (Matches Your Homepage Layout) -->
+<div class="bottom-page">
+  <div class="quick-links">
+    <p class="quick-links-p">Quick Links</p>
+    <div class="bottom-left-div">
+      <a class="bottom-left-anchor" href="contact.html">Apply for Certification</a>
+      <a class="bottom-left-anchor" href="benefits.html">Benefits</a>
+      <a class="bottom-left-anchor" href="career.html">Careers</a>
+      <a class="bottom-left-anchor" href="certification.html">Certification Procedure</a>
+      <a class="bottom-left-anchor" href="governance.html">Governance</a>
+      <a class="bottom-left-anchor" href="https://www.greentrace.org/">Green Trace</a>
+      <a class="bottom-left-anchor" href="serviceproviders.html">Where to buy GL produce</a>
+    </div>
+  </div>
+  
+  <div class="further-inquiries">
+    <p class="for-p">For Further Inquiries</p>
+    <p class="contact-p">Contact:</p>
+    <p class="green-p">The Green Label Secretariat</p>
+    <p class="ministry-p">MoFA Directorate of Crop Services</p>
+    <p class="beach-p">Horticulture Development Unit</p>
+    <p class="osu-p">AESL Building, 2nd Floor, Accra</p>
+    <p class="number-p">+233 55 843 9499</p>
+    <p class="number-p">+233 50 962 4909</p>
+    <p><a class="mail-p" href="mailto:info@ghanagreenlabel.org">info@ghanagreenlabel.org</a></p>
+    <p class="open-p">Open Weekdays: 8am - 5pm</p>
+  </div>
+    
+  <div class="follow-on-div">
+  <p class="follow-on-facebook">Follow us on Facebook</p>
+  <!-- Official Facebook Page Plugin Iframe Embedding -->
+  <iframe 
+    class="iframe"
+    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FGhanaGreenLabel&tabs=timeline&width=340&height=130&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" 
+    width="440" 
+    height="230" 
+    style="border:none; overflow:hidden; border-radius:8px;" 
+    scrolling="no" 
+    frameborder="0" 
+    allowfullscreen="true" 
+    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+  </iframe>
+</div>
+  <div class="bottom-right-div">
+    <p class="recent-tweet">Recent Tweets</p>
+  </div>
+</div>
+
+<div class="footnote">
+  <p class="ghana">© Ghana Green Label 2026</p>
+  <div class="bottom-icon1">
+    <a href="https://web.facebook.com/search/top?q=ghana%20green%20label"><i class="fa-brands fa-facebook" style="color: #f8fbff;"></i></a>
+    <a href="https://twitter.com/GhGreenLabel"><i class="fa-brands fa-twitter" style="color: #f8fbff;"></i></a>
+    <a href="https://Instagram/greenlabel"><i class="fa-brands fa-instagram" style="color: #f8fbff;"></i></a>
+    <a href="https://www.linkedin.com/greenlabel"><i class="fa-brands fa-linkedin" style="color: #f8fbff;"></i></a>
+  </div>
+</div>
+
+<a class="moveToTop" id="moveUp" style="cursor: pointer;">Back to Top</a>
+
+<!-- Interactive Accordion Script -->
+<script>
+  const faqQuestions = document.querySelectorAll('.faq-question');
+
+  faqQuestions.forEach(question => {
+    question.addEventListener('click', () => {
+      // Toggle active class for arrow icon rotation
+      question.classList.toggle('active');
+      
+      const answer = question.nextElementSibling;
+      
+      // Expand or collapse based on current max-height state
+      if (answer.style.maxHeight && answer.style.maxHeight !== '0px') {
+        answer.style.maxHeight = '0px';
+      } else {
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+
+<script src="mainbody.js"></script>
+</body>
+</html>

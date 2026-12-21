@@ -1,0 +1,291 @@
+/* ==========================================================================
+   1. Typography Base Rules
+   ========================================================================== */
+h3, h4 {
+  font-family: 'Raleway', sans-serif;
+  color: #2e5a2f;
+  margin-top: 0;
+}
+
+/* ==========================================================================
+   2. Main Layout Framework (Responsive Split Engine)
+   ========================================================================== */
+.main-text {
+  display: flex;
+  flex-direction: column; /* Vertical single-column list default for mobile layout */
+  gap: 30px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.main-left, 
+.main-right {
+  width: 100%; /* Spans full width fluidly on small viewports */
+  box-sizing: border-box;
+}
+
+.main-left {
+  margin-top: 20px;
+}
+
+.main-text-sub {
+  color: #666666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* Desktop Presentation Layout Pivot */
+@media only screen and (min-width: 768px) {
+  .main-text {
+    flex-direction: row; /* Horizontal layout mapping */
+    justify-content: space-between;
+    padding: 40px 20px;
+  }
+
+  .main-left {
+    flex: 1;
+    margin-top: 0;
+    padding-right: 30px;
+  }
+
+  .main-right {
+    width: 45%; /* Retains perfect symmetry against text columns */
+  }
+}
+
+/* ==========================================================================
+   3. Slideshow System & Image Containers
+   ========================================================================== */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.body-image1 {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.body-image, #mySlide {
+  display: flex;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Floating Caption System */
+.text {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #444444;
+  padding: 10px 16px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  
+  /* Mobile Positioning Fallback Bounds */
+  bottom: 20px;
+  left: 15px;
+  font-size: 1rem;
+  max-width: 85%;
+}
+
+/* Desktop Caption Transformation */
+@media only screen and (min-width: 768px) {
+  .text {
+    bottom: 40px;
+    left: -20px; /* Safe artistic layout offset pop-out style */
+    font-size: 1.65rem;
+    padding: 14px 24px 14px 40px;
+    border-radius: 30px;
+    max-width: 75%;
+  }
+}
+
+@media only screen and (max-width: 360px) {
+  .text {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    bottom: 10px;
+  }
+}
+
+/* Dot Navigation Indicators */
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 15px 4px 0 4px;
+  background-color: #b3b3b3;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.4s ease;
+}
+
+.active {
+  background-color: #2e5a2f; /* Highlight active dot with brand colors */
+}
+
+/* ==========================================================================
+   4. Media Downloads & Document Buttons
+   ========================================================================== */
+.media-links {
+  display: flex;
+  flex-wrap: wrap; /* Prevents overflow clipping on small screens */
+  gap: 12px;
+  margin-top: 30px;
+  align-items: center;
+  width: 100%;
+}
+
+.pdf-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background-color: #f0f0f0;
+  color: #333333;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: background-color 0.2s ease;
+}
+
+.pdf-download:hover {
+  background-color: #e2e2e2;
+}
+
+.media-button2 {
+  background-color: #e7e5e5;
+  padding: 8px 6px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.media-button2:hover {
+  cursor: pointer;
+  background-color: #dad8da;
+}
+
+.media-icon {
+  height: 14px;
+  width: auto;
+}
+
+/* ==========================================================================
+   5. Institutional Partner Grid Row
+   ========================================================================== */
+.partners-logo {    
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 column layout for mobile viewports */
+  gap: 15px;
+  align-items: center;
+  margin: 30px 0;
+}
+
+@media only screen and (min-width: 768px) {
+  .partners-logo {    
+    grid-template-columns: repeat(5, 1fr); /* Spreads out perfectly into 5 columns on desktop */
+    gap: 25px;
+  }
+}
+
+/* ==========================================================================
+   6. Global Floating Back to Top Button Component
+   ========================================================================== */
+.moveToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #2e5a2f;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  padding: 12px 20px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 9999;
+  cursor: pointer;
+
+  /* State configurations initialized hidden */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.2s ease;
+}
+
+.moveToTop.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.moveToTop:hover {
+  background-color: #4CAF50;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* ==========================================================================
+   7. Animation Modules
+   ========================================================================== */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+@keyframes autoplay {
+  from { opacity: 0.4; }
+  to { opacity: 0.8; }
+}
+
+@keyframes slideInFromRight {
+  0% { 
+    transform: translateX(100%); 
+    opacity: 0; 
+  }
+  100% { 
+    transform: translateX(0); 
+    opacity: 1; 
+  }
+}
+
+@keyframes slideInFromLeft {
+  0% { 
+    transform: translateX(-100%); 
+    opacity: 0; 
+  }
+  100% { 
+    transform: translateX(0); 
+    opacity: 1; 
+  }
+}
